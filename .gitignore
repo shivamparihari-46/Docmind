@@ -1,0 +1,40 @@
+#  Environment variables
+.env
+
+#  Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+#  Virtual environment
+myenv/
+venv/
+env/
+
+#  Uploaded documents (user files)
+uploaded_docs/
+
+#  FAISS / vector store files
+*.faiss
+*.pkl
+*.index
+
+#  Logs
+*.log
+
+#  VS Code settings
+.vscode/
+
+#  OS files
+.DS_Store
+Thumbs.db
+
+#  Build files
+build/
+dist/
+*.egg-info/
+
+#  Temporary files
+*.tmp
+*.temp
